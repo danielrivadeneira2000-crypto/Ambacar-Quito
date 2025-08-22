@@ -1,0 +1,22 @@
+- Marca (variables fáciles de editar): 
+  NOMBRE_MARCA = "MotorPlus"
+  SLOGAN = "Encuentra tu auto ideal con financiamiento flexible"
+  WHATSAPP = "+593999999999"
+  EMAIL = "ventas@motorplus.com"
+  DIRECCION = "Av. Principal 123, Quito"
+  HORARIO = "Lun–Sáb 9:00–18:00"
+- Tipografía: Google Fonts (ej. 'Montserrat' para cuerpo y 'Oswald' para títulos).
+- Paleta: negro, gris metálico, acentos en rojo (automotriz). Definir variables CSS (custom properties) para colores y spacing.
+- SEO básico: <title> persuasivo, <meta name="description">, etiquetas Open Graph, favicon placeholder, marcado JSON-LD de Organization.
+- Performance: imágenes con loading="lazy", tamaños definidos, CSS optimizado, sin frameworks.
+- Accesibilidad: etiquetas semánticas, aria-labels, contraste suficiente, foco visible, alt en imágenes.
+- Navegación sticky y scroll suave. 
+1) ENCABEZADO STICKY
+   - Logotipo tipográfico (texto o SVG simple).
+   - Menú con anclas: Beneficios, Catálogo, Testimonios, Financiamiento, Contacto.
+   - Botón destacado "Cotiza ahora".
+2) HERO (pantalla completa)
+   - Título fuerte (H1) con SLOGAN.
+   - Subtítulo breve con propuesta de valor.
+   - Botones: "Cotiza ahora" (ancla a formulario) y "WhatsApp" (enlace directo: https://wa.me/593999999999?text=Quiero%20cotizar%20un%20auto).
+   - Imagen o fondo relacionado a autos (usar placeholder y clase utilitaria para reemplazar fácil).
